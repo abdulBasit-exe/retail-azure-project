@@ -1,0 +1,31 @@
+store_id,product_id,customer_id,transaction_id,quantity,transaction_date,first_name,last_name,email,phone,city,registration_date,product_name,category,price,store_name,location,totalAmout
+5,7,101,28,3,2024-11-15,Ravi,Yadav,user101@example.com,9887654321,Delhi,2023-09-14,Smartwatch,Electronics,4999.00,Mega Plaza,Chennai,14997.00
+3,1,102,11,2,2024-08-11,Nina,Joshi,user102@example.com,9876543210,Mumbai,2024-01-21,Wireless Mouse,Electronics,799.99,Tech World Outlet,Bangalore,1599.98
+4,1,103,18,3,2024-09-05,Sonal,Sharma,user103@example.com,9865432109,Bangalore,2023-07-10,Wireless Mouse,Electronics,799.99,Downtown Mini Store,Pune,2399.97
+3,3,104,13,4,2025-05-04,Karan,Patel,user104@example.com,9854321098,Hyderabad,2024-02-05,Yoga Mat,Fitness,499.00,Tech World Outlet,Bangalore,1996.00
+3,1,105,21,5,2024-10-02,Riya,Singh,user105@example.com,9843210987,Chennai,2023-06-28,Wireless Mouse,Electronics,799.99,Tech World Outlet,Bangalore,3999.95
+2,5,105,5,1,2025-03-17,Riya,Singh,user105@example.com,9843210987,Chennai,2023-06-28,Notebook Set,Stationery,149.00,High Street Store,Delhi,149.00
+4,3,105,2,5,2024-11-12,Riya,Singh,user105@example.com,9843210987,Chennai,2023-06-28,Yoga Mat,Fitness,499.00,Downtown Mini Store,Pune,2495.00
+3,9,107,22,4,2024-11-16,Priya,Kapoor,user107@example.com,9821098765,Ahmedabad,2023-05-12,Dumbbell Set,Fitness,1999.00,Tech World Outlet,Bangalore,7996.00
+1,5,108,12,4,2025-05-26,Rahul,Verma,user108@example.com,9810987654,Kolkata,2023-08-19,Notebook Set,Stationery,149.00,City Mall Store,Mumbai,596.00
+5,8,109,17,5,2024-07-10,Pooja,Mehta,user109@example.com,9809876543,Delhi,2024-04-01,Desk Organizer,Accessories,399.00,Mega Plaza,Chennai,1995.00
+2,7,110,7,5,2025-01-01,Deepak,Nair,user110@example.com,9798765432,Mumbai,2023-10-14,Smartwatch,Electronics,4999.00,High Street Store,Delhi,24995.00
+3,7,110,6,5,2025-01-04,Deepak,Nair,user110@example.com,9798765432,Mumbai,2023-10-14,Smartwatch,Electronics,4999.00,Tech World Outlet,Bangalore,24995.00
+4,8,116,30,5,2025-03-16,Rakesh,Kapoor,user116@example.com,9732109876,Kolkata,2023-06-15,Desk Organizer,Accessories,399.00,Downtown Mini Store,Pune,1995.00
+4,8,116,25,5,2024-12-13,Rakesh,Kapoor,user116@example.com,9732109876,Kolkata,2023-06-15,Desk Organizer,Accessories,399.00,Downtown Mini Store,Pune,1995.00
+4,8,116,19,4,2024-07-14,Rakesh,Kapoor,user116@example.com,9732109876,Kolkata,2023-06-15,Desk Organizer,Accessories,399.00,Downtown Mini Store,Pune,1596.00
+2,2,116,3,3,2025-05-01,Rakesh,Kapoor,user116@example.com,9732109876,Kolkata,2023-06-15,Bluetooth Speaker,Electronics,1299.49,High Street Store,Delhi,3898.47
+2,6,118,16,4,2024-11-29,Vikram,Mehta,user118@example.com,9710987654,Mumbai,2023-04-22,Water Bottle,Fitness,299.00,High Street Store,Delhi,1196.00
+4,9,119,29,2,2025-06-03,Kunal,Nair,user119@example.com,9709876543,Bangalore,2023-08-10,Dumbbell Set,Fitness,1999.00,Downtown Mini Store,Pune,3998.00
+4,1,120,14,5,2024-07-17,Alka,Mishra,user120@example.com,9698765432,Hyderabad,2023-12-01,Wireless Mouse,Electronics,799.99,Downtown Mini Store,Pune,3999.95
+1,8,120,4,1,2024-11-02,Alka,Mishra,user120@example.com,9698765432,Hyderabad,2023-12-01,Desk Organizer,Accessories,399.00,City Mall Store,Mumbai,399.00
+5,6,121,15,5,2025-05-19,Sanjay,Patel,user121@example.com,9687654321,Chennai,2024-01-10,Water Bottle,Fitness,299.00,Mega Plaza,Chennai,1495.00
+4,9,122,23,2,2025-04-30,Tina,Kapoor,user122@example.com,9676543210,Pune,2023-09-20,Dumbbell Set,Fitness,1999.00,Downtown Mini Store,Pune,3998.00
+3,1,123,9,2,2024-10-08,Arjun,Yadav,user123@example.com,9665432109,Ahmedabad,2024-02-25,Wireless Mouse,Electronics,799.99,Tech World Outlet,Bangalore,1599.98
+2,2,124,10,5,2024-08-27,Kavita,Sharma,user124@example.com,9654321098,Kolkata,2023-11-15,Bluetooth Speaker,Electronics,1299.49,High Street Store,Delhi,6497.45
+5,1,125,24,1,2024-07-14,Tarun,Verma,user125@example.com,9643210987,Delhi,2024-04-05,Wireless Mouse,Electronics,799.99,Mega Plaza,Chennai,799.99
+2,6,126,26,2,2024-09-21,Bhavna,Nair,user126@example.com,9632109876,Mumbai,2023-07-17,Water Bottle,Fitness,299.00,High Street Store,Delhi,598.00
+5,7,126,8,2,2025-06-08,Bhavna,Nair,user126@example.com,9632109876,Mumbai,2023-07-17,Smartwatch,Electronics,4999.00,Mega Plaza,Chennai,9998.00
+1,8,127,27,1,2024-10-10,Rohit,Mehta,user127@example.com,9621098765,Bangalore,2023-08-30,Desk Organizer,Accessories,399.00,City Mall Store,Mumbai,399.00
+4,8,127,1,4,2025-03-31,Rohit,Mehta,user127@example.com,9621098765,Bangalore,2023-08-30,Desk Organizer,Accessories,399.00,Downtown Mini Store,Pune,1596.00
+1,5,130,20,2,2024-07-30,Tanvi,Kapoor,user130@example.com,9598765432,Pune,2023-12-22,Notebook Set,Stationery,149.00,City Mall Store,Mumbai,298.00
